@@ -1,0 +1,67 @@
+.movie-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #1b1b38);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.movie-container {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  gap: 30px;
+  background:lightgrey;
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.movie-poster img {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.movie-details {
+  max-width: 600px;
+}
+
+.movie-title {
+  font-size: 32px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.movie-overview {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.movie-rating,
+.movie-release {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.back-btn {
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: #ff4757;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #e84118;
+}
